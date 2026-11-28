@@ -1,5 +1,7 @@
 # Кофе по весам
 
+**[Попробовать демо](https://mainstarkov.github.io/node-coffee-ratio/)**
+
 Калькулятор для фильтр-кофе. По весу кофе и пропорции рассчитывает, сколько граммов воды понадобится.
 
 [Открыть демо](https://mainstarkov.github.io/node-coffee-ratio/)
